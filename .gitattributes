@@ -1,2 +1,44 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Google</title>
+        <style>
+            .img{
+                display: block;
+                margin: auto;
+                width: 30%;
+                padding-top: 120px;
+               
+            }
+            .search_box {
+                display: block;
+                margin:auto;
+                width:400px;
+                height:45px;
+                font-size: medium;
+                font-weight: bold;
+                padding-top: 0;
+            
+
+            }
+            .search {
+                width: 150px;
+                height: 30px;
+                display: block;
+                margin:auto;
+            }
+
+        </style>
+
+    </head>
+    <body>
+        <img class="img" src="Google-logo.png">
+        <input class="search_box" type="text" placeholder="Search">
+        <button class="search">
+            Search
+        </button>
+
+    </body>
+</html>
